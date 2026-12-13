@@ -96,3 +96,9 @@ Thumbs.db
 
 # React Router
 .react-router/
+
+# Added by cleanup: dependencies, secrets and local files
+venv/
+.env.*
+!.env.example
+dump.rdb
